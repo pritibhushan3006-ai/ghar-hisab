@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Free offline household money notebook: udhaar with WhatsApp reminders, daily expenses and bill split. English, Hindi, Marathi.">
+<meta name="theme-color" content="#d84315">
+<title>Ghar Hisaab – Udhaar, Kharcha &amp; Split</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+<div id="warn" class="warn hide" role="status"></div>
+<header><div><h1><span aria-hidden="true">🏠</span> <span data-t="title"></span></h1><p class="sub" data-t="sub"></p></div>
+<select id="lang" aria-label="Language" class="auto"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select></header>
+<nav role="tablist" aria-label="Sections"><button role="tab" id="tab-u" aria-controls="u" data-tab="u" data-t="t1"></button><button role="tab" id="tab-k" aria-controls="k" data-tab="k" data-t="t2"></button><button role="tab" id="tab-s" aria-controls="s" data-tab="s" data-t="t3"></button><button role="tab" id="tab-b" aria-controls="b" data-tab="b" data-t="t4"></button></nav>
+
+<section id="u" role="tabpanel" aria-labelledby="tab-u" tabindex="0"><div id="al" role="status"></div>
+<div class="card"><div class="mut" data-t="net"></div><div class="big" id="net"></div></div>
+<div class="card"><label for="un" data-t="name"></label><input id="un" list="pl" maxlength="40" autocomplete="off"><datalist id="pl"></datalist><label for="up" data-t="ph"></label><input id="up" type="tel" inputmode="tel" maxlength="16" placeholder="98XXXXXXXX">
+<label for="ua" data-t="amt"></label><input id="ua" type="number" inputmode="decimal" min="0" step="0.01">
+<label for="uo" data-t="note"></label><input id="uo" maxlength="60"><label for="ud" data-t="due"></label><input id="ud" type="date">
+<div class="row"><button class="p" id="ug" data-t="gave"></button><button class="p" id="ut" data-t="got"></button></div><div class="err" role="alert" id="ue"></div></div>
+<div id="ul"></div>
+</section>
+
+<section id="k" role="tabpanel" aria-labelledby="tab-k" tabindex="0" class="hide">
+<div class="card"><div class="mut" data-t="month"></div><select id="km" aria-label="Month"></select><div class="big" id="kt"></div><div id="kc"></div></div>
+<div class="card"><label for="ka" data-t="amt"></label><input id="ka" type="number" inputmode="decimal" min="0" step="0.01">
+<label for="kcat" data-t="cat"></label><select id="kcat"></select>
+<label for="ko" data-t="note"></label><input id="ko" maxlength="60">
+<div class="row"><button class="p" id="kadd" data-t="add"></button></div><div class="err" role="alert" id="ke"></div></div>
+<div class="card" id="kl"></div>
+</section>
+
+<section id="s" role="tabpanel" aria-labelledby="tab-s" tabindex="0" class="hide">
+<div class="card"><label for="sb" data-t="bill"></label><input id="sb" type="number" inputmode="decimal" min="0" step="0.01">
+<label for="sp" data-t="ppl"></label><input id="sp" type="number" inputmode="numeric" min="1" max="500" value="2">
+<div class="err" role="alert" id="se"></div><div class="mut" data-t="each"></div><div class="big" id="sr" aria-live="polite">—</div><div class="mut" id="sx"></div></div>
+</section>
+
+<section id="b" role="tabpanel" aria-labelledby="tab-b" tabindex="0" class="hide">
+<div class="card"><p data-t="bk1"></p>
+<div class="row"><button id="bshow" data-t="show"></button><button id="bcopy" data-t="copy"></button></div>
+<label for="bt" data-t="bk2"></label><textarea id="bt" spellcheck="false"></textarea>
+<div class="row"><button class="p" id="brest" data-t="restore"></button></div><div class="err" role="alert" id="be"></div>
+<p class="mut" data-t="priv"></p></div>
+<div class="card"><button class="bad" id="bwipe" data-t="wipe"></button></div>
+</section>
+</main>
+<div id="toast" class="toast hide" role="status" aria-live="polite"></div>
+<script src="i18n.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

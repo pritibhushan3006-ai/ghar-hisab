@@ -1,0 +1,13 @@
+{
+  "name": "ghar-hisaab",
+  "version": "1.0.0",
+  "description": "Free offline household money notebook: udhaar with WhatsApp reminders, expenses and bill split (English, Hindi, Marathi).",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "test:e2e": "python3 tests/e2e.py",
+    "start": "python3 -m http.server 8000"
+  },
+  "engines": { "node": ">=18" }
+}
